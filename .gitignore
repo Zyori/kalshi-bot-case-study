@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env.*
+!.env.example
+.env.local
+.env.development
+.env.production
+
+# Keys
+*.pem
+*.key
+
+# Runtime state
+sessions/*
+!sessions/.gitkeep
+!sessions/README.md
+*.pid
+bot.log
+dashboard/bot.log
+dashboard-dev.log
+
+# Kill switch
+kill.lock
+kill.ack
+
+# Logs
+logs/
+
+# Build
+dist/
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Local tooling
+.claude/
